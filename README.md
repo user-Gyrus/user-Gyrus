@@ -15,15 +15,13 @@ Building scalable web applications and solving real-world problems through techn
 💻 Full-Stack Developer passionate about building modern web applications
 
 🌱 Currently exploring:
-- Databricks
-- Apache Spark
-- Azure AI Search
+- Angular framework
+- Springboot
 - Cloud Technologies
 
 🎯 Interested in:
 - Full-Stack Development
 - SaaS Products
-- Cloud Engineering
 - Cybersecurity
 
 📍 Based in India
@@ -48,7 +46,7 @@ Building scalable web applications and solving real-world problems through techn
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 
-### Cloud & Tools
+### Version Control
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github)
